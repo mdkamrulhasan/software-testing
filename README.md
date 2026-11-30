@@ -234,6 +234,10 @@ Teams will design and execute appropriate tests, document test results and defec
 
 Each team will submit project documentation and deliver a final presentation. Team members are expected to clearly describe their individual and collective contributions.
 
+- **Project guidelines:** [`SE_Project-Guidelines.pdf`](docs/SE_Project-Guidelines.pdf); slides: [`se413_project_guidelines.pdf`](lectures/F26/se413_project_guidelines.pdf)
+- **Project groups:** [`SE_Project_Grouping_Organized.docx.pdf`](docs/SE_Project_Grouping_Organized.docx.pdf)
+- **Assignment 1 overview slides:** [`se413_assignment1.pdf`](lectures/F26/se413_assignment1.pdf) (the assignment itself: [`Assignment1_unit-testing.pdf`](eval/Assignment1_unit-testing.pdf))
+
 ---
 
 ## Recommended References
