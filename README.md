@@ -16,6 +16,18 @@ Software now runs much of daily life, from banking and health care to transporta
 
 This course treats testing as an engineering discipline rather than an afterthought. Students learn to design tests systematically, automate them, measure how thorough they are, and run them at every level, from a single function to a complete system checked against its users' acceptance criteria. Throughout the semester, a single Python project in [`demo-testing-suite/`](demo-testing-suite/) grows week by week alongside the readings, so each new technique is applied to working code. The course ends with continuous testing pipelines and emerging techniques, including AI-assisted testing.
 
+```mermaid
+flowchart LR
+    U["<b>Unit testing</b><br/>one function or class"] --> I["<b>Integration testing</b><br/>modules, APIs, databases"]
+    I --> S["<b>System testing</b><br/>the whole running system"]
+    S --> A["<b>Acceptance testing</b><br/>does it meet users' needs?"]
+    CI(["<b>Continuous testing</b><br/>every level runs automatically on every change"])
+    CI -.-> U
+    CI -.-> I
+    CI -.-> S
+    CI -.-> A
+```
+
 ---
 
 ## Instructor
@@ -74,6 +86,19 @@ By the end of this course, students should be able to:
 ---
 
 ## Tentative Course Schedule
+
+The course moves through six phases (weeks as taught in Fall 2026):
+
+```mermaid
+flowchart LR
+    P1["<b>Foundations & unit testing</b><br/>Weeks 1–3<br/>pytest, test case design"]
+    P2["<b>TDD & test doubles</b><br/>Weeks 4–5<br/>mocks, control-flow graphs"]
+    P3["<b>Coverage & data flow</b><br/>Weeks 6–7<br/>def-use, coverage tools"]
+    P4["<b>Functional testing</b><br/>Weeks 8–9<br/>decision tables, pairwise,<br/>property-based"]
+    P5["<b>Integration, system &<br/>acceptance testing</b><br/>Weeks 10–11"]
+    P6["<b>Continuous & AI-assisted<br/>testing, project</b><br/>Weeks 13–16"]
+    P1 --> P2 --> P3 --> P4 --> P5 --> P6
+```
 
 > **Note:** The schedule is tentative and subject to change.
 
