@@ -10,6 +10,14 @@ Welcome to the GitHub repository for **SE 413/513: Software Testing** at Grand V
 
 ---
 
+## Introduction
+
+Software now runs much of daily life, from banking and health care to transportation and communication. It is also changing faster than ever: teams ship updates continuously, systems depend on many external services, and more code is written with help from AI tools. In this setting, a defect that slips through can reach millions of users within hours. Testing is how developers gain justified confidence that software does what it should, and keeps doing it as the code changes.
+
+This course treats testing as an engineering discipline rather than an afterthought. Students learn to design tests systematically, automate them, measure how thorough they are, and run them at every level, from a single function to a complete system checked against its users' acceptance criteria. Throughout the semester, a single Python project in [`demo-testing-suite/`](demo-testing-suite/) grows week by week alongside the readings, so each new technique is applied to working code. The course ends with continuous testing pipelines and emerging techniques, including AI-assisted testing.
+
+---
+
 ## Instructor
 
 **Dr. Kamrul Hasan**  
