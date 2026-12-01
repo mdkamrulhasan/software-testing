@@ -55,6 +55,9 @@ def server_logs(stage):
 
 
 STAGES = [
+    Stage("acceptance", "-m acceptance: the customer's examples",
+          [*PYTEST, "-m", "acceptance", "-n", "auto",
+           *junit("acceptance"), *server_logs("acceptance")]),
     Stage("static", "pylint, errors only: crashes waiting to happen, no style",
           [sys.executable, "-m", "pylint", "--errors-only",
            "shop", "fakes", "serve.py", "variants.py", "pipeline.py"]),
@@ -69,9 +72,9 @@ STAGES = [
           [*PYTEST, "tests/contract", *junit("contract")]),
     Stage("system", "-m system: the running shop, tests in parallel",
           [*PYTEST, "-m", "system", "-n", "auto", *junit("system"), *server_logs("system")]),
-    Stage("acceptance", "-m acceptance: the customer's examples",
-          [*PYTEST, "-m", "acceptance", "-n", "auto",
-           *junit("acceptance"), *server_logs("acceptance")]),
+    # Stage("acceptance", "-m acceptance: the customer's examples",
+    #       [*PYTEST, "-m", "acceptance", "-n", "auto",
+    #        *junit("acceptance"), *server_logs("acceptance")]),
 ]
 BY_NAME = {stage.name: stage for stage in STAGES}
 
