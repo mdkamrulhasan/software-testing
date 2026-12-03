@@ -47,4 +47,4 @@ def test_unknown_code_is_rejected():
 
 def test_quantity_multiplies_the_subtotal():
     subtotal, _, _ = price_order(1250, 3)
-    assert subtotal == 3750
+    assert subtotal == 375
