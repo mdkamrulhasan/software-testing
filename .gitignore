@@ -8,5 +8,6 @@ htmlcov/
 coverage.xml
 coverage.json
 .hypothesis/
-# Week 13: the shop pipeline's JUnit reports and kept server logs
+# Weeks 13 and 15: the shop pipeline's JUnit reports and kept server logs
 demo-testing-suite/demos/continuous_advanced_testing/reports/
+demo-testing-suite/demos/course_review/reports/

@@ -36,6 +36,8 @@ Companion pieces:
 - `docs/DEMO_GUIDE_week14_advanced_ai_testing.md` — the same, for
   Week 14 (Advanced Testing, Emerging Techniques, and AI-Assisted
   Testing: contract testing; AI-generated tests, measured).
+- `docs/DEMO_GUIDE_week15_course_review.md` — the same, for Week 15
+  (Course Review: every concept of the course, re-done on the shop).
 - `docs/CHANGE_SUMMARY_weekNN.pdf` — student-facing, week-by-week
   summaries of what changed in this codebase and why.
 - `final_project/README.md` — how the final project is meant to build
@@ -171,6 +173,14 @@ demos/                  Deliberately isolated teaching examples — NOT
                              defective component (SHOP_PAYMENTS=no_idempotency)
                              is caught only by the contract. Run it from
                              inside that folder.
+  course_review/             Week 15: Weeks 13-14's shop with every earlier
+                             technique (Weeks 2-8) re-done on its own code:
+                             test doubles, TDD (shop/status.py), EP/BVA,
+                             decision table, state transitions, pairwise,
+                             properties, CFG/DU-pair tests. Two more
+                             defective components (SHOP_COUPONS=boundary,
+                             SHOP_PAYMENTS=dollars). Run it from inside
+                             that folder.
 
 docs/
   DEMO_GUIDE_week02_pytest_fixtures.md         Week 2, slide-by-slide
@@ -184,6 +194,7 @@ docs/
   DEMO_GUIDE_week11_system_acceptance_testing.md  Week 11, section-by-section
   DEMO_GUIDE_week13_continuous_testing.md     Week 13, section-by-section
   DEMO_GUIDE_week14_advanced_ai_testing.md    Week 14, section-by-section
+  DEMO_GUIDE_week15_course_review.md          Week 15, part-by-part
   CHANGE_SUMMARY_week0N.tex / .pdf             Student-facing change summaries
 
 final_project/          Scaffold + a stated working assumption — read
@@ -276,7 +287,9 @@ only a `contract` marker to `pytest.ini`; the counts above are
 unchanged. Their pipeline, contract tests, flaky examples, and
 AI-generated suites live in `demos/continuous_advanced_testing/` — see
 `docs/DEMO_GUIDE_week13_continuous_testing.md` and
-`docs/DEMO_GUIDE_week14_advanced_ai_testing.md`.
+`docs/DEMO_GUIDE_week14_advanced_ai_testing.md`. Week 15's review adds
+nothing to the default run either; its shop and tests live in
+`demos/course_review/` — see `docs/DEMO_GUIDE_week15_course_review.md`.
 
 ## Extending this for the *next* lecture
 
