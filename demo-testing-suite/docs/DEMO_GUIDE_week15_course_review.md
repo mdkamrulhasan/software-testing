@@ -10,6 +10,8 @@ pip install -r ../../requirements.txt
 pytest -q                        # 129 passed, ~11 s
 ```
 
+Hand out `reading_materials/w15_course_review_cheatsheet.pdf` (two pages; every command below, with its expected result).
+
 The review follows the reading's order: Part 0 (map), Part I top-down
 through the levels, Part II the design techniques on one function,
 Part III back up to the pipeline. Each block below is one live demo;

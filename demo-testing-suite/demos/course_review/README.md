@@ -13,6 +13,9 @@ with Python 3.13, pytest 9.1, pytest-xdist 3.8, pytest-cov 7.1, hypothesis
 line by line (and its `tests/unit/test_pricing.py` keeps the imposed
 bug used in class).
 
+A two-page command cheat sheet, with the expected result of every command, is in
+`reading_materials/w15_course_review_cheatsheet.pdf` (also the reading's appendix).
+
 **Run every command from this folder:**
 
 ```bash
